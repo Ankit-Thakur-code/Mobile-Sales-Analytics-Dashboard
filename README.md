@@ -21,7 +21,7 @@ An interactive **Power BI dashboard** that provides insights into mobile phone s
 
 ## 📸 Dashboard Preview
 
-![Mobile Sales Dashboard](Images/dashboard.png)
+![Mobile Sales Dashboard](dashboard.png)
 
 ## 📂 Repository Structure
 
